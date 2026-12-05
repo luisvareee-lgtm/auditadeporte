@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "totales": {
   "publica": 13,
   "a_medias": 6,
   "no_publica": 17,
   "jurisdicciones": 36,
   "clubes": 25,
-  "documentos_leidos": 294,
-  "encontrados_para_revisar": 6,
+  "documentos_leidos": 306,
+  "encontrados_para_revisar": 7,
   "publicados": 0
  },
  "fuente_marco_legal": "https://www.fundacionapolo.org/wp-content/uploads/2023/08/INFORME-Leyes-de-ACCESO-A-LA-INFO-PUBLICA.pdf",
@@ -253,10 +253,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 29,
+   "documentos_leidos": 35,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -748,7 +748,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1086,10 +1086,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 14,
-   "encontrados_para_revisar": 0,
+   "documentos_leidos": 20,
+   "encontrados_para_revisar": 1,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1114,7 +1114,7 @@
     {
      "clave": "deporte_adaptado",
      "texto": "Documentos sobre deporte adaptado",
-     "estado": "no_encontrado"
+     "estado": "parcial"
     }
    ],
    "documentos": [],
@@ -1605,7 +1605,7 @@
    "documentos_leidos": 19,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1691,7 +1691,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1867,7 +1867,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1929,7 +1929,7 @@
    "documentos_leidos": 30,
    "encontrados_para_revisar": 2,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -1993,7 +1993,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -2110,7 +2110,7 @@
    "documentos_leidos": 23,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -2176,7 +2176,7 @@
    "documentos_leidos": 0,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -2285,12 +2285,6 @@
    "boletin_oficial": null,
    "fuentes": [
     {
-     "nombre": "UNCuyo: transferencias y becas",
-     "url": "https://www.uncuyo.edu.ar/transparencia/transferencias",
-     "tipo": "Transparencia y presupuesto",
-     "responde": true
-    },
-    {
      "nombre": "UNCuyo: compras y contrataciones",
      "url": "https://www.uncuyo.edu.ar/transparencia/compras-y-contrataciones",
      "tipo": "Compras y licitaciones",
@@ -2301,12 +2295,18 @@
      "url": "https://www.uncuyo.edu.ar/transparencia/informacion-presupuestaria",
      "tipo": "Transparencia y presupuesto",
      "responde": true
+    },
+    {
+     "nombre": "UNCuyo: transferencias y becas",
+     "url": "https://www.uncuyo.edu.ar/transparencia/transferencias",
+     "tipo": "Transparencia y presupuesto",
+     "responde": true
     }
    ],
    "documentos_leidos": 41,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-03",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
@@ -2407,22 +2407,22 @@
    "boletin_oficial": null,
    "fuentes": [
     {
-     "nombre": "Presupuesto Abierto: datos abiertos de ejecución",
-     "url": "https://www.presupuestoabierto.gob.ar/sici/datos-abiertos",
-     "tipo": "Datos oficiales",
-     "responde": true
-    },
-    {
      "nombre": "Boletín Oficial de la República Argentina",
      "url": "https://www.boletinoficial.gob.ar/",
      "tipo": "Boletín oficial",
+     "responde": true
+    },
+    {
+     "nombre": "Presupuesto Abierto: datos abiertos de ejecución",
+     "url": "https://www.presupuestoabierto.gob.ar/sici/datos-abiertos",
+     "tipo": "Datos oficiales",
      "responde": true
     }
    ],
    "documentos_leidos": 26,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-05",
    "checklist": [
     {
      "clave": "boletin",
