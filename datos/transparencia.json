@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "totales": {
-  "publica": 14,
-  "a_medias": 5,
+  "publica": 13,
+  "a_medias": 6,
   "no_publica": 17,
   "jurisdicciones": 36,
   "clubes": 25,
-  "documentos_leidos": 308,
+  "documentos_leidos": 309,
   "encontrados_para_revisar": 7,
   "publicados": 0
  },
@@ -107,7 +107,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -256,7 +256,7 @@
    "documentos_leidos": 35,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-10",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -333,7 +333,7 @@
    "documentos_leidos": 24,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-10",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -524,7 +524,7 @@
    "documentos_leidos": 3,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -748,7 +748,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-05",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -815,7 +815,7 @@
    "documentos_leidos": 9,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -935,8 +935,8 @@
    "club_ids": [
     "deportivo-malagueno"
    ],
-   "estado": "publica",
-   "motivo": "Publica documentos oficiales que se pueden revisar.",
+   "estado": "a_medias",
+   "motivo": "Publica información (compras, presupuesto o transparencia), pero no encontramos su boletín oficial revisable.",
    "sitio_web": "https://www.malagueno.gob.ar/",
    "boletin_oficial": null,
    "fuentes": [
@@ -944,7 +944,7 @@
      "nombre": "Malagueño: digesto de ordenanzas y resoluciones",
      "url": "https://digesto.malagueno.gob.ar/",
      "tipo": "Boletín oficial",
-     "responde": true
+     "responde": false
     },
     {
      "nombre": "Malagueño: portal de transparencia",
@@ -956,12 +956,12 @@
    "documentos_leidos": 5,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
      "texto": "Boletín oficial con decretos y resoluciones",
-     "estado": "completo"
+     "estado": "parcial"
     },
     {
      "clave": "compras",
@@ -1089,7 +1089,7 @@
    "documentos_leidos": 20,
    "encontrados_para_revisar": 1,
    "publicados": 0,
-   "ultima_revision": "2026-12-05",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1219,7 +1219,7 @@
    "documentos_leidos": 25,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-04",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1605,7 +1605,7 @@
    "documentos_leidos": 19,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1691,7 +1691,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1867,7 +1867,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1926,10 +1926,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 32,
+   "documentos_leidos": 33,
    "encontrados_para_revisar": 2,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -1993,7 +1993,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -2110,7 +2110,7 @@
    "documentos_leidos": 23,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -2176,7 +2176,7 @@
    "documentos_leidos": 0,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
@@ -2407,22 +2407,22 @@
    "boletin_oficial": null,
    "fuentes": [
     {
-     "nombre": "Boletín Oficial de la República Argentina",
-     "url": "https://www.boletinoficial.gob.ar/",
-     "tipo": "Boletín oficial",
-     "responde": true
-    },
-    {
      "nombre": "Presupuesto Abierto: datos abiertos de ejecución",
      "url": "https://www.presupuestoabierto.gob.ar/sici/datos-abiertos",
      "tipo": "Datos oficiales",
+     "responde": true
+    },
+    {
+     "nombre": "Boletín Oficial de la República Argentina",
+     "url": "https://www.boletinoficial.gob.ar/",
+     "tipo": "Boletín oficial",
      "responde": true
     }
    ],
    "documentos_leidos": 26,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-11",
+   "ultima_revision": "2026-12-12",
    "checklist": [
     {
      "clave": "boletin",
