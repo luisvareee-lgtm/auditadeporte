@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "totales": {
   "publica": 13,
   "a_medias": 6,
   "no_publica": 17,
   "jurisdicciones": 36,
   "clubes": 25,
-  "documentos_leidos": 311,
+  "documentos_leidos": 317,
   "encontrados_para_revisar": 8,
   "publicados": 0
  },
@@ -956,7 +956,7 @@
    "documentos_leidos": 5,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-12",
+   "ultima_revision": "2026-12-17",
    "checklist": [
     {
      "clave": "boletin",
@@ -1356,7 +1356,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-16",
+   "ultima_revision": "2026-12-17",
    "checklist": [
     {
      "clave": "boletin",
@@ -2303,10 +2303,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 41,
+   "documentos_leidos": 47,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-05",
+   "ultima_revision": "2026-12-17",
    "checklist": [
     {
      "clave": "boletin",
