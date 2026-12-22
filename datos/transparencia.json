@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "totales": {
   "publica": 14,
   "a_medias": 5,
@@ -256,7 +256,7 @@
    "documentos_leidos": 35,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-19",
+   "ultima_revision": "2026-12-22",
    "checklist": [
     {
      "clave": "boletin",
@@ -318,22 +318,22 @@
    "boletin_oficial": null,
    "fuentes": [
     {
-     "nombre": "Berazategui: boletín municipal",
-     "url": "https://berazategui.gob.ar/boletin-municipal",
-     "tipo": "Boletín oficial",
-     "responde": true
-    },
-    {
      "nombre": "Berazategui: licitaciones",
      "url": "https://berazategui.gob.ar/licitaciones",
      "tipo": "Compras y licitaciones",
+     "responde": true
+    },
+    {
+     "nombre": "Berazategui: boletín municipal",
+     "url": "https://berazategui.gob.ar/boletin-municipal",
+     "tipo": "Boletín oficial",
      "responde": true
     }
    ],
    "documentos_leidos": 24,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-19",
+   "ultima_revision": "2026-12-22",
    "checklist": [
     {
      "clave": "boletin",
@@ -595,7 +595,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-19",
+   "ultima_revision": "2026-12-22",
    "checklist": [
     {
      "clave": "boletin",
@@ -1356,7 +1356,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-19",
+   "ultima_revision": "2026-12-22",
    "checklist": [
     {
      "clave": "boletin",
