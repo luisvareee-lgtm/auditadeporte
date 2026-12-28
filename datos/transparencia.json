@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "totales": {
-  "publica": 12,
+  "publica": 13,
   "a_medias": 7,
-  "no_publica": 17,
+  "no_publica": 16,
   "jurisdicciones": 36,
   "clubes": 25,
-  "documentos_leidos": 320,
+  "documentos_leidos": 328,
   "encontrados_para_revisar": 8,
   "publicados": 0
  },
@@ -256,7 +256,7 @@
    "documentos_leidos": 35,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-26",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -318,22 +318,22 @@
    "boletin_oficial": null,
    "fuentes": [
     {
-     "nombre": "Berazategui: licitaciones",
-     "url": "https://berazategui.gob.ar/licitaciones",
-     "tipo": "Compras y licitaciones",
-     "responde": true
-    },
-    {
      "nombre": "Berazategui: boletín municipal",
      "url": "https://berazategui.gob.ar/boletin-municipal",
      "tipo": "Boletín oficial",
+     "responde": true
+    },
+    {
+     "nombre": "Berazategui: licitaciones",
+     "url": "https://berazategui.gob.ar/licitaciones",
+     "tipo": "Compras y licitaciones",
      "responde": true
     }
    ],
    "documentos_leidos": 24,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-26",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -595,7 +595,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-25",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -1356,7 +1356,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-25",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -1605,7 +1605,7 @@
    "documentos_leidos": 19,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -1691,7 +1691,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -1867,7 +1867,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -1926,10 +1926,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 38,
+   "documentos_leidos": 39,
    "encontrados_para_revisar": 3,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -2110,7 +2110,7 @@
    "documentos_leidos": 23,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
@@ -2161,8 +2161,8 @@
     "cilsa-santa-fe",
     "crol-rosario"
    ],
-   "estado": "no_publica",
-   "motivo": "Sus páginas oficiales no respondieron en las últimas revisiones (tres o más intentos seguidos).",
+   "estado": "publica",
+   "motivo": "Publica documentos oficiales que se pueden revisar.",
    "sitio_web": "https://www.santafe.gov.ar/",
    "boletin_oficial": null,
    "fuentes": [
@@ -2170,18 +2170,18 @@
      "nombre": "Boletín Oficial de Santa Fe",
      "url": "https://www.santafe.gov.ar/boletinoficial/",
      "tipo": "Boletín oficial",
-     "responde": false
+     "responde": true
     }
    ],
-   "documentos_leidos": 0,
+   "documentos_leidos": 7,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
      "texto": "Boletín oficial con decretos y resoluciones",
-     "estado": "parcial"
+     "estado": "completo"
     },
     {
      "clave": "compras",
@@ -2422,7 +2422,7 @@
    "documentos_leidos": 26,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-27",
+   "ultima_revision": "2026-12-28",
    "checklist": [
     {
      "clave": "boletin",
