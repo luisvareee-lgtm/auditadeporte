@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "totales": {
-  "publica": 13,
-  "a_medias": 7,
+  "publica": 12,
+  "a_medias": 8,
   "no_publica": 16,
   "jurisdicciones": 36,
   "clubes": 25,
-  "documentos_leidos": 336,
+  "documentos_leidos": 348,
   "encontrados_para_revisar": 8,
   "publicados": 0
  },
@@ -935,8 +935,8 @@
    "club_ids": [
     "deportivo-malagueno"
    ],
-   "estado": "publica",
-   "motivo": "Publica documentos oficiales que se pueden revisar.",
+   "estado": "a_medias",
+   "motivo": "Publica datos, pero algunas de sus páginas oficiales no respondieron en la última revisión.",
    "sitio_web": "https://www.malagueno.gob.ar/",
    "boletin_oficial": null,
    "fuentes": [
@@ -950,13 +950,13 @@
      "nombre": "Malagueño: portal de transparencia",
      "url": "https://www.malagueno.gob.ar/transparencia/",
      "tipo": "Transparencia y presupuesto",
-     "responde": true
+     "responde": false
     }
    ],
    "documentos_leidos": 5,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-26",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -971,7 +971,7 @@
     {
      "clave": "presupuesto",
      "texto": "Presupuesto y su ejecución",
-     "estado": "completo"
+     "estado": "parcial"
     },
     {
      "clave": "normas",
@@ -1356,7 +1356,7 @@
    "documentos_leidos": 10,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-28",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -1605,7 +1605,7 @@
    "documentos_leidos": 19,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -1691,7 +1691,7 @@
    "documentos_leidos": 8,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -1867,7 +1867,7 @@
    "documentos_leidos": 1,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -1929,7 +1929,7 @@
    "documentos_leidos": 41,
    "encontrados_para_revisar": 3,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -2110,7 +2110,7 @@
    "documentos_leidos": 23,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -2173,10 +2173,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 13,
+   "documentos_leidos": 19,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -2303,10 +2303,10 @@
      "responde": true
     }
    ],
-   "documentos_leidos": 47,
+   "documentos_leidos": 53,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-17",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
@@ -2422,7 +2422,7 @@
    "documentos_leidos": 26,
    "encontrados_para_revisar": 0,
    "publicados": 0,
-   "ultima_revision": "2026-12-30",
+   "ultima_revision": "2026-12-31",
    "checklist": [
     {
      "clave": "boletin",
